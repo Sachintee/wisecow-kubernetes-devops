@@ -1,0 +1,5 @@
+
+# TLS certificates and private keys
+tls/
+*.key
+*.crt

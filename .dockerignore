@@ -1,0 +1,12 @@
+.git
+.github
+k8s
+scripts
+logs
+*.log
+*.pem
+*.key
+.env
+README.md
+tls/
+*.crt
