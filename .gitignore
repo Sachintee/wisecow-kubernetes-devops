@@ -3,3 +3,6 @@
 tls/
 *.key
 *.crt
+
+# Generated application and system logs
+logs/
